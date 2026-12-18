@@ -27,6 +27,7 @@
             <UCheckbox class="my-4" v-model="settingStore.showTimeLine" label="显示日进度"></UCheckbox>
             <UCheckbox class="my-4" v-model="settingStore.showDayLine" label="显示月进度"></UCheckbox>
             <UCheckbox class="my-4" v-model="settingStore.showMonthLine" label="显示年进度"></UCheckbox>
+            <UCheckbox class="my-4" v-model="settingStore.showYearLine" label="显示年度时间比例条"></UCheckbox>
         </ComCard>
     </USlideover>
 

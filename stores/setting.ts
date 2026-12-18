@@ -40,6 +40,10 @@ export const useSettingStore = defineStore('setting', () => {
         maxAge: cookieMaxAge,
         default: () => true
     })
+    const showYearLine = useCookie('showYearLine', {
+        maxAge: cookieMaxAge,
+        default: () => true
+    })
 
     const motto = useCookie('motto', {
         maxAge: cookieMaxAge,
@@ -70,6 +74,7 @@ export const useSettingStore = defineStore('setting', () => {
         showMonthLine,
         showDayLine,
         showTimeLine,
+        showYearLine,
         motto,
         textShadowOpacity,
         textShadowColor,

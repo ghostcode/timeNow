@@ -25,6 +25,9 @@
                 <DayLine v-if="settingStore.showDayLine"></DayLine>
                 <MonthLine v-if="settingStore.showMonthLine"></MonthLine>
             </div>
+            <div v-if="settingStore.showYearLine" class="px-[4px]">
+                <YearLine></YearLine>
+            </div>
         </div>
         <UModal v-model="modalState">
             <ComCard label="remind" :close="close">
