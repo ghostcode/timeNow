@@ -1,10 +1,10 @@
 <template>
-    <div class="w-full select-none font-digital-dismay px-[4px]">
+    <div class="group w-full select-none font-digital-dismay px-[4px]">
         <div class="flex justify-between text-[1vw] text-gray-600 mb-[4px]">
             <span>{{ dateStore.year }}</span>
-            <span>{{ displayPercent }}%</span>
+            <span class="opacity-0 transition-all group-hover:opacity-100">{{ displayPercent }}%</span>
         </div>
-        <div class="w-full h-[6px] bg-gray-900 rounded overflow-hidden">
+        <div class="w-full h-[12px] bg-gray-900 rounded overflow-hidden cursor-default">
             <div class="h-full bg-orange-500 transition-all" :style="{ width: widthStyle }"></div>
         </div>
     </div>
