@@ -16,9 +16,9 @@
 
 # 相关地址
 
-[Demo 演示](https://now.muyi.dev)
+[在线预览](https://now.heibanbao.win/)
 
-[GitHub 源码](https://github.com/NMTuan/timeNow)
+[GitHub 源码](https://github.com/ghostcode/timeNow)
 
 # 开发背景
 
@@ -33,8 +33,3 @@
 本项目基于以下技术开发：
 
 `Nuxt v3` `Nuxt UI` `Pinia` `RemixIcon`
-
-# 支持一下
-
-<img src="./public/wepay.jpg" title="" alt="" height="240">
-<img src="./public/alipay.jpg" title="" alt="" height="240">
