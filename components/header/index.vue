@@ -13,19 +13,7 @@
             {{ settingStore.motto }}
         </div>
         <div class="flex-shrink-0 opacity-0 transition-all group-hover:opacity-100">
-            <!--  -->
-            <HeaderIcon @click="donateVisiable = true" name="i-ri-cup-line"></HeaderIcon>
-            <UModal v-model="donateVisiable" :ui="{ width: 'sm:max-w-4xl' }">
-                <div class="py-16">
-                    <div class="flex justify-around">
-                        <img class="h-96" src="/wepay.jpg" alt="">
-                        <img class="h-96" src="/alipay.jpg" alt="">
-                    </div>
-                </div>
-            </UModal>
-
-            <HeaderIcon name="i-ri-github-line" href="https://github.com/NMTuan/timeNow"></HeaderIcon>
-            <HeaderIcon name="i-ri-twitter-line" href="https://twitter.com/NMTuans"></HeaderIcon>
+            <HeaderIcon name="i-ri-github-line" href="https://github.com/ghostcode/timeNow"></HeaderIcon>
 
             <HeaderToggleFullScreen />
 
@@ -36,5 +24,4 @@
 </template>
 <script setup>
 const settingStore = useSettingStore()
-const donateVisiable = ref(false)
 </script>
